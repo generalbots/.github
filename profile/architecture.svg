@@ -258,5 +258,5 @@
   </g>
 
   <!-- Footer -->
-  <text x="550" y="800" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#484f58">cargo build —workspace · Code Name: Guaribas · AGPL-3.0</text>
+  <text x="550" y="800" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#484f58">cargo build —workspace · Code Name: Guaribas · MIT</text>
 </svg>

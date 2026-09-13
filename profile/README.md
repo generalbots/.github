@@ -5,15 +5,37 @@
 
 <p align="center">
   <code>Rust 1.96+</code>
-  <code>AGPL-3.0</code>
-  <code>398k LOC</code>
-  <code>100+ crates</code>
+  <code>MIT</code>
+  <code>537k LOC</code>
+  <code>113 crates</code>
   <code>Monorepo</code>
   <br />
   <strong>Enterprise-Grade LLM Orchestrator &amp; AI Automation Platform</strong>
   <br />
   Convention over Configuration · Code-less approach
 </p>
+
+<p align="center">
+  <a href="https://github.com/generalbots/generalbots/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=generalbots/generalbots" alt="Contributors to General Bots" />
+  </a>
+</p>
+
+---
+
+## What it looks like
+
+### Desktop suite — `:3000`
+
+<a href="generalbots-desktop.png"><img src="generalbots-desktop.png" alt="The General Bots desktop suite in its light theme, filling a browser window" width="100%" /></a>
+
+Every application opens as a window **inside one desktop shell**, so Chat, CRM, Drive, Mail, Calendar and Meetings sit side by side instead of in separate browser tabs. The capture above is its light theme; a theme manager also offers dark and wallpapered variants.
+
+### Cloud console — `:4000`
+
+<a href="generalbots-cloud.png"><img src="generalbots-cloud.png" alt="The General Bots cloud console in its dark theme, filling a browser window" width="100%" /></a>
+
+The control plane for running General Bots as a service: store, plans and offers, organisation and workspace management, and the usage dashboard. It shares the brand's dark-first visual system, and the capture above is that theme. It carries no login — authentication is served separately at `:5000`.
 
 ---
 
@@ -80,7 +102,6 @@ All 100+ crates live under [`botserver/crates/`](https://github.com/GeneralBots/
 | [`botresearch`](https://github.com/GeneralBots/generalbots/tree/main/botserver/crates/botresearch) | Web search, KB exploration, deep research |
 | [`botmodelsbridge`](https://github.com/GeneralBots/generalbots/tree/main/botserver/crates/botmodelsbridge) | BotModels API bridge |
 | [`botmultimodal`](https://github.com/GeneralBots/generalbots/tree/main/botserver/crates/botmultimodal) | Image, video, audio, speech |
-| [`botkb`](https://github.com/GeneralBots/generalbots/tree/main/botserver/crates/botkb) | Knowledge base — embeddings & retrieval |
 | [`botnvidia`](https://github.com/GeneralBots/generalbots/tree/main/botserver/crates/botnvidia) | NVIDIA GPU monitoring |
 | [`botvision`](https://github.com/GeneralBots/generalbots/tree/main/botserver/crates/botvision) | Computer vision |
 | [`boteval`](https://github.com/GeneralBots/generalbots/tree/main/botserver/crates/boteval) | LLM evaluation |
@@ -240,7 +261,7 @@ All 100+ crates live under [`botserver/crates/`](https://github.com/GeneralBots/
 
 ## License
 
-`AGPL-3.0` — True open source with dual licensing option.
+`MIT` — see [LICENSE](https://github.com/generalbots/generalbots/blob/main/LICENSE).
 
 ---
 

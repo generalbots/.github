@@ -154,7 +154,7 @@
   <path d="M 620 405 L 735 310" stroke="#30363d" stroke-width="1" fill="none" stroke-dasharray="3,3"/>
 
   <!-- Footer -->
-  <text x="450" y="500" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#30363d">Code Name: Guaribas · AGPL-3.0 · cargo build —workspace</text>
+  <text x="450" y="500" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#30363d">Code Name: Guaribas · MIT · cargo build —workspace</text>
 
   <!-- Core crate count badge -->
   <text x="450" y="520" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#484f58">Core 9 · Channels 6 · AI 6 · Business 10 · Productivity 10 · Infrastructure 14 · UI 2</text>
