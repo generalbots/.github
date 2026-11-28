@@ -237,6 +237,7 @@ All 100+ crates live under [`botserver/crates/`](https://github.com/GeneralBots/
 | [generalbots](https://github.com/GeneralBots/generalbots) | Core monorepo — Rust |
 | [botcoder](https://github.com/GeneralBots/botcoder) | LLM code generator — Rust |
 | [helicoder](https://github.com/GeneralBots/helicoder) | VR coding environment (Bevy) — Rust |
+| [magazine](https://github.com/GeneralBots/magazine) | Magazine editions — covers & PDF links |
 | [website](https://github.com/GeneralBots/website) | generalbots.org — TypeScript |
 | [.github](https://github.com/GeneralBots/.github) | Organization profile & config |
 
