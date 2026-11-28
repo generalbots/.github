@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://generalbots.org/icons/general-bots-text.svg" width="400" alt="General Bots" />
+  <img src="general-bots-text.svg" width="400" alt="General Bots" />
 </p>
 
 <p align="center">
@@ -36,6 +36,12 @@ Every application opens as a window **inside one desktop shell**, so Chat, CRM, 
 <a href="generalbots-cloud.png"><img src="generalbots-cloud.png" alt="The General Bots cloud console in its dark theme, filling a browser window" width="100%" /></a>
 
 The control plane for running General Bots as a service: store, plans and offers, organisation and workspace management, and the usage dashboard. It shares the brand's dark-first visual system, and the capture above is that theme. It carries no login — authentication is served separately at `:5000`.
+
+### Magazine — `generalbots.org/magazine`
+
+<a href="https://generalbots.org/magazine/viewer.html?issue=2026-11"><img src="magazine-cover-2026-11.jpg" alt="General Bots Magazine issue #41, November 2026 — O Cavalo de General Bots" width="200" /></a>
+
+[Read issue #41 online](https://generalbots.org/magazine/viewer.html?issue=2026-11) · [Download the PDF (5.1 MB)](https://generalbots.org/magazine/o-cavalo-de-general-bots-2026-11-41.pdf)
 
 ---
 
