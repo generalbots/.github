@@ -41,7 +41,7 @@ The control plane for running General Bots as a service: store, plans and offers
 
 <a href="https://generalbots.org/magazine/viewer.html?issue=2026-11"><img src="magazine-cover-2026-11.jpg" alt="General Bots Magazine issue Nº 02, November 2026 — O Cavalo de General Bots" width="200" /></a>
 
-[Read issue Nº 02 online](https://generalbots.org/magazine/viewer.html?issue=2026-11) · [Download the PDF (5.1 MB)](https://generalbots.org/magazine/o-cavalo-de-general-bots-2026-11-2.pdf)
+[Read issue Nº 02 online](https://generalbots.org/magazine/viewer.html?issue=2026-11) · [Download the PDF (5.1 MB)](https://generalbots.org/magazine/general-bots-magazine-2026-11-02.pdf)
 
 ---
 
